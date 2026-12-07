@@ -4,7 +4,7 @@
 	icon = 'icons/obj/kitchen.dmi'
 	icon_state = "plate"
 	w_class = WEIGHT_CLASS_BULKY //No backpack.
-	custom_materials = list(/datum/material/iron=2000)
+	custom_materials = list(/datum/material/iron=200)
 	///How many things fit on this plate?
 	var/max_items = 8
 	///The offset from side to side the food items can have on the plate
@@ -51,8 +51,23 @@
 	A.attackby(object_to_eat, user)
 	return TRUE //No normal attack
 
+/obj/item/plate/equipped(mob/user, slot, initial)
+	. = ..()
+	for(var/atom/food as anything in vis_contents)
+		food.plane = plane
+		food.layer = layer
+
+
+/obj/item/plate/dropped(mob/user, silent)
+	. = ..()
+	for(var/atom/food as anything in vis_contents)
+		food.plane = plane
+		food.layer = layer
+
 ///This proc adds the food to viscontents and makes sure it can deregister if this changes.
 /obj/item/plate/proc/AddToPlate(obj/item/item_to_plate)
+	item_to_plate.plane = plane // shouldnt need to undo this, as the only way it'll get off the plate is getting picked up, which changes these vars
+	item_to_plate.layer = layer // or breaking the plate, which requires throwing (and therefore dropping) it. @ me if i'm wrong
 	vis_contents += item_to_plate
 	item_to_plate.flags_1 |= IS_ONTOP_1
 	RegisterSignal(item_to_plate, COMSIG_MOVABLE_MOVED, PROC_REF(ItemMoved))
@@ -75,7 +90,7 @@
 	name = "buffet plate"
 	desc = "A large plate made for the professional catering industry but also apppreciated by mukbangers and other persons of considerable size and heft."
 	icon_state = "plate_large"
-	custom_materials = list(/datum/material/iron=4000)
+	custom_materials = list(/datum/material/iron=350)
 	max_items = 12
 	max_x_offset = 8
 	max_height_offset = 12
@@ -84,7 +99,7 @@
 	name = "appetizer plate"
 	desc = "A small plate, perfect for appetizers, desserts or trendy modern cusine."
 	icon_state = "plate_small"
-	custom_materials = list(/datum/material/iron=1000)
+	custom_materials = list(/datum/material/iron=150)
 	max_items = 4
 	max_x_offset = 4
 	max_height_offset = 5
@@ -97,6 +112,7 @@
 	force = 5
 	throwforce = 5
 	sharpness = SHARP_EDGED
+	w_class = WEIGHT_CLASS_TINY
 	/// How many variants of shard there are
 	var/variants = 5
 

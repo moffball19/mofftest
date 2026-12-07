@@ -443,7 +443,7 @@
 			var/injury_roll = rand(1, round(min(wounding_types[wounding_type], WOUND_MAX_CONSIDERED_DAMAGE) * damage_mult) ** WOUND_DAMAGE_EXPONENT) + wounding_mods
 			if(injury_roll > highest_roll)
 				highest_wound_type = wounding_type
-				highest_roll = highest_roll
+				highest_roll = injury_roll
 			wound_rolls[wounding_series] = max(injury_roll, wound_rolls[wounding_series])
 	if(!wound_rolls.len)
 		CRASH("check_wounding called with a null wounding_types list!")
@@ -827,6 +827,8 @@
 		return
 	owner.update_health_hud() //update the healthdoll
 	owner.update_body()
+	if(bodypart_disabled && held_index && owner.pull_hand && owner.get_item_for_held_index(held_index) == owner.pull_hand)
+		owner.stop_pulling()
 
 ///Proc to change the value of the `owner` variable and react to the event of its change.
 /obj/item/bodypart/proc/set_owner(new_owner)
