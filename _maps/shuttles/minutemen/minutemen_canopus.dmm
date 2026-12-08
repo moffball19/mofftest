@@ -131,7 +131,6 @@
 	pixel_y = -10;
 	id = "c_workshopshutters";
 	name = "Workshop Shutters Control";
-	req_one_access = list(10,48);
 	req_ship_access = 1
 	},
 /turf/open/floor/plasteel/mono/dark,
@@ -941,7 +940,7 @@
 	},
 /obj/structure/table/chem,
 /obj/structure/sink/chem{
-	pixel_y = -5;
+	pixel_y = -2;
 	pixel_x = -3;
 	name = "bathroom sink";
 	dir = 1
@@ -1264,7 +1263,6 @@
 	pixel_y = -10;
 	id = "c_workshopshutters";
 	name = "Workshop Shutters Control";
-	req_one_access = list(10,48);
 	req_ship_access = 1
 	},
 /obj/structure/reagent_dispensers/foamtank,
@@ -2367,6 +2365,47 @@
 	},
 /turf/open/floor/plasteel/dark,
 /area/space)
+"lM" = (
+/obj/effect/turf_decal/box/white/corners{
+	color = "#B7D993";
+	dir = 1
+	},
+/obj/effect/turf_decal/box/white/corners{
+	color = "#B7D993";
+	dir = 4
+	},
+/obj/structure/closet/secure_closet/engineering_chief{
+	name = "foreman's equipment locker"
+	},
+/obj/item/storage/backpack/duffelbag/engineering,
+/obj/item/storage/backpack/industrial,
+/obj/item/storage/backpack/satchel/eng,
+/obj/item/storage/backpack/messenger/engi,
+/obj/item/clothing/under/clip,
+/obj/item/clothing/shoes/workboots{
+	pixel_x = -8;
+	pixel_y = -8
+	},
+/obj/item/clothing/shoes/jackboots{
+	pixel_x = 8;
+	pixel_y = -7
+	},
+/obj/item/clothing/suit/hazardvest,
+/obj/item/clothing/gloves/insulated{
+	pixel_y = -4
+	},
+/obj/item/clothing/head/soft/utility_navy{
+	pixel_y = 7;
+	pixel_x = -4
+	},
+/obj/item/clothing/head/hardhat/white{
+	pixel_x = 4;
+	pixel_y = 7
+	},
+/obj/item/storage/belt/utility/chief/full,
+/obj/item/clothing/glasses/welding,
+/turf/open/floor/plasteel/tech/grid,
+/area/space)
 "lO" = (
 /obj/machinery/button/door{
 	dir = 8;
@@ -2648,6 +2687,15 @@
 	},
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /turf/open/floor/plating,
+/area/space)
+"mX" = (
+/obj/structure/table,
+/obj/effect/turf_decal/corner/transparent/blue/full,
+/obj/item/modular_computer/laptop/preset/civilian{
+	pixel_y = 10;
+	pixel_x = 2
+	},
+/turf/open/floor/plasteel/dark,
 /area/space)
 "mZ" = (
 /obj/effect/turf_decal/trimline/transparent/blue/filled/line{
@@ -3929,12 +3977,6 @@
 	},
 /area/space)
 "sW" = (
-/obj/structure/closet/secure_closet/armory2{
-	anchored = 1;
-	populate = 0;
-	name = "ammunition locker";
-	req_access = list(1)
-	},
 /obj/effect/turf_decal/techfloor,
 /obj/item/stock_parts/cell/gun{
 	pixel_y = -3;
@@ -4863,6 +4905,30 @@
 	icon_state = "platingdmg2"
 	},
 /area/space)
+"wF" = (
+/obj/effect/turf_decal/corner/transparent/blue/bordercee{
+	dir = 1
+	},
+/obj/structure/table/chem,
+/obj/structure/sink/chem{
+	pixel_y = -2;
+	pixel_x = -3;
+	name = "kitchen sink";
+	dir = 1
+	},
+/obj/item/reagent_containers/glass/rag{
+	pixel_y = 10;
+	pixel_x = 6
+	},
+/obj/machinery/airalarm/directional/south,
+/obj/structure/extinguisher_cabinet/directional/west{
+	pixel_y = 6
+	},
+/obj/machinery/firealarm/directional/west{
+	pixel_y = -6
+	},
+/turf/open/floor/plasteel/mono/dark,
+/area/space)
 "wH" = (
 /obj/effect/turf_decal/industrial/warning/green/fulltile,
 /obj/structure/rack,
@@ -5123,9 +5189,6 @@
 /obj/item/storage/backpack/medic{
 	pixel_x = 9;
 	pixel_y = -14
-	},
-/obj/structure/closet/secure_closet/medical3{
-	populate = 0
 	},
 /obj/item/clothing/suit/toggle/labcoat,
 /obj/effect/turf_decal/trimline/transparent/blue/filled,
@@ -7332,10 +7395,120 @@
 /obj/effect/turf_decal/corner/transparent/blue/full,
 /turf/open/floor/plasteel/dark,
 /area/space)
+"Ia" = (
+/obj/structure/closet/secure_closet/miner{
+	name = "excavator's locker"
+	},
+/obj/effect/turf_decal/trimline/transparent/mauve/line,
+/obj/item/storage/backpack/duffelbag,
+/obj/item/storage/backpack/security/clip,
+/obj/item/storage/backpack/satchel/sec/clip,
+/obj/item/storage/backpack/messenger,
+/obj/item/clothing/suit/hazardvest{
+	pixel_x = -4
+	},
+/obj/item/clothing/suit/toggle/flight{
+	pixel_x = 4
+	},
+/obj/item/clothing/shoes/jackboots{
+	pixel_x = -8;
+	pixel_y = -7
+	},
+/obj/item/clothing/shoes/cowboy/black{
+	pixel_y = -7;
+	pixel_x = 8
+	},
+/obj/item/clothing/gloves/color/black{
+	pixel_y = -10;
+	pixel_x = -4
+	},
+/obj/item/clothing/gloves/long/black{
+	pixel_y = -10;
+	pixel_x = 4
+	},
+/obj/item/clothing/head/hardhat/dblue{
+	pixel_x = -4;
+	pixel_y = 8
+	},
+/obj/item/clothing/head/helmet/m10/clip_vc{
+	pixel_x = 4;
+	pixel_y = 8;
+	name = "Surplus CM-12 Helmet"
+	},
+/obj/item/storage/belt/military/assault,
+/obj/item/clothing/glasses/hud/diagnostic,
+/obj/item/radio/headset/alt,
+/turf/open/floor/plasteel/tech/grid,
+/area/space)
 "Id" = (
 /obj/structure/window/reinforced/fulltile,
 /obj/structure/grille,
 /turf/open/floor/plating,
+/area/space)
+"If" = (
+/obj/effect/turf_decal/corner/opaque/white/half,
+/obj/effect/turf_decal/corner/opaque/white/half{
+	dir = 1
+	},
+/obj/structure/table/chem,
+/obj/structure/sink/chem{
+	pixel_y = 7;
+	pixel_x = -3;
+	name = "bathroom sink";
+	dir = 1
+	},
+/obj/structure/mirror{
+	pixel_y = 28
+	},
+/obj/effect/turf_decal/siding/white{
+	dir = 8
+	},
+/turf/open/floor/plasteel/white,
+/area/space)
+"Ik" = (
+/obj/item/storage/backpack/duffelbag,
+/obj/item/storage/backpack/security/clip,
+/obj/item/storage/backpack/satchel/sec/clip,
+/obj/item/storage/backpack/messenger,
+/obj/item/clothing/under/clip/formal{
+	pixel_x = -4
+	},
+/obj/item/clothing/under/clip/formal/alt{
+	pixel_x = 4
+	},
+/obj/item/clothing/accessory/clip_formal_overshirt,
+/obj/item/clothing/shoes/laceup{
+	pixel_y = -13;
+	pixel_x = -8
+	},
+/obj/item/clothing/shoes/jackboots{
+	pixel_x = 8;
+	pixel_y = -7
+	},
+/obj/item/clothing/suit/armor/clip_trenchcoat{
+	pixel_x = -8
+	},
+/obj/item/clothing/suit/toggle/lawyer/clip{
+	pixel_x = 8
+	},
+/obj/item/clothing/gloves/color/black{
+	pixel_y = -10
+	},
+/obj/item/clothing/head/clip/boonie{
+	pixel_x = -4;
+	pixel_y = 4
+	},
+/obj/item/clothing/head/flatcap/clip{
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/item/clothing/head/clip/slouch,
+/obj/item/radio/headset/clip/alt/captain,
+/obj/structure/closet/wall/blue/directional/east{
+	name = "captain's locker";
+	req_access_txt = "20"
+	},
+/turf/open/floor/wood/walnut,
 /area/space)
 "Ip" = (
 /obj/machinery/atmospherics/pipe/simple/green/hidden/layer1{
@@ -7648,6 +7821,35 @@
 	},
 /obj/structure/catwalk/over/plated_catwalk/dark,
 /turf/open/floor/plating,
+/area/space)
+"Kw" = (
+/obj/effect/turf_decal/techfloor,
+/obj/item/stock_parts/cell/gun{
+	pixel_y = -3;
+	pixel_x = 6
+	},
+/obj/item/stock_parts/cell/gun{
+	pixel_y = -3;
+	pixel_x = 6
+	},
+/obj/item/stock_parts/cell/gun{
+	pixel_y = -3;
+	pixel_x = 6
+	},
+/obj/item/stock_parts/cell/gun/sharplite{
+	pixel_x = -4
+	},
+/obj/item/stock_parts/cell/gun/sharplite{
+	pixel_x = -4
+	},
+/obj/item/stock_parts/cell/gun/sharplite{
+	pixel_x = -4
+	},
+/obj/structure/closet/secure_closet/armory{
+	name = "ammunition locker";
+	req_access = list(19)
+	},
+/turf/open/floor/plasteel/tech,
 /area/space)
 "KA" = (
 /obj/structure/sign/clip,
@@ -8962,6 +9164,44 @@
 	},
 /turf/open/floor/plasteel/white,
 /area/space)
+"QF" = (
+/obj/effect/turf_decal/box/white/corners{
+	color = "#B7D993";
+	dir = 8
+	},
+/obj/effect/turf_decal/box/white/corners{
+	color = "#B7D993"
+	},
+/obj/structure/closet/secure_closet/engineering_personal,
+/obj/item/storage/backpack/duffelbag/engineering,
+/obj/item/storage/backpack/industrial,
+/obj/item/storage/backpack/satchel/eng,
+/obj/item/storage/backpack/messenger/engi,
+/obj/item/clothing/under/clip,
+/obj/item/clothing/shoes/workboots{
+	pixel_x = -8;
+	pixel_y = -8
+	},
+/obj/item/clothing/shoes/jackboots{
+	pixel_x = 8;
+	pixel_y = -7
+	},
+/obj/item/clothing/suit/hazardvest,
+/obj/item/clothing/gloves/insulated{
+	pixel_y = -4
+	},
+/obj/item/clothing/head/soft/utility_navy{
+	pixel_y = 7;
+	pixel_x = -4
+	},
+/obj/item/clothing/head/hardhat/dblue{
+	pixel_y = 7;
+	pixel_x = 4
+	},
+/obj/item/storage/belt/utility/full/engi,
+/obj/item/clothing/glasses/welding,
+/turf/open/floor/plasteel/tech/grid,
+/area/space)
 "QM" = (
 /obj/effect/turf_decal/trimline/transparent/blue/corner{
 	dir = 8
@@ -9133,9 +9373,6 @@
 /obj/effect/turf_decal/siding/white{
 	dir = 1
 	},
-/obj/structure/closet/secure_closet/medical3{
-	populate = 0
-	},
 /obj/item/storage/backpack/duffelbag/med,
 /obj/item/storage/backpack/medic,
 /obj/item/storage/backpack/satchel/med,
@@ -9169,6 +9406,9 @@
 /obj/item/clothing/head/clip/corpsman,
 /obj/item/clothing/glasses/hud/health,
 /obj/item/storage/belt/medical/webbing/clip,
+/obj/structure/closet/secure_closet/medical{
+	name = "doctor's locker"
+	},
 /turf/open/floor/plasteel/white,
 /area/space)
 "RN" = (
@@ -9549,9 +9789,6 @@
 /obj/effect/turf_decal/corner/transparent/blue/diagonal,
 /obj/effect/turf_decal/siding/white{
 	dir = 1
-	},
-/obj/structure/closet/secure_closet/medical3{
-	populate = 0
 	},
 /obj/structure/sign/poster/contraband/xenofauna_parasite{
 	pixel_y = 32
@@ -10526,6 +10763,51 @@
 "ZW" = (
 /obj/structure/chair/comfy/blue/directional/north,
 /turf/open/floor/carpet/blue,
+/area/space)
+"ZY" = (
+/obj/item/storage/backpack/duffelbag,
+/obj/item/storage/backpack/security/clip,
+/obj/item/storage/backpack/satchel/sec/clip,
+/obj/item/storage/backpack/messenger,
+/obj/item/clothing/under/clip/formal{
+	pixel_x = -4
+	},
+/obj/item/clothing/under/clip/formal/alt{
+	pixel_x = 4
+	},
+/obj/item/clothing/accessory/clip_formal_overshirt,
+/obj/item/clothing/shoes/laceup{
+	pixel_y = -13;
+	pixel_x = -8
+	},
+/obj/item/clothing/shoes/jackboots{
+	pixel_x = 8;
+	pixel_y = -7
+	},
+/obj/item/clothing/suit/armor/clip_trenchcoat{
+	pixel_x = -8
+	},
+/obj/item/clothing/suit/toggle/lawyer/clip{
+	pixel_x = 8
+	},
+/obj/item/clothing/gloves/color/black{
+	pixel_y = -10
+	},
+/obj/item/clothing/head/clip/boonie{
+	pixel_x = -4;
+	pixel_y = 4
+	},
+/obj/item/clothing/head/flatcap/clip{
+	pixel_x = 4;
+	pixel_y = 4
+	},
+/obj/item/clothing/head/clip/slouch,
+/obj/item/radio/headset/clip/alt,
+/obj/structure/closet/wall/blue/directional/east{
+	name = "foreman's personal locker";
+	req_access_txt = "56"
+	},
+/turf/open/floor/wood/walnut,
 /area/space)
 "ZZ" = (
 /obj/structure/closet/secure_closet/miner{
@@ -12082,8 +12364,8 @@ vY
 rP
 KW
 kp
-pY
-SA
+lM
+QF
 vY
 Gb
 rc
@@ -12592,7 +12874,7 @@ op
 Fl
 RP
 KM
-ZZ
+Ia
 Id
 Kg
 zj
@@ -12694,12 +12976,12 @@ wY
 ge
 RP
 KM
-ZZ
+Ia
 Id
 Yl
 Tb
 Nb
-bC
+mX
 qo
 hG
 Id
@@ -13822,7 +14104,7 @@ mc
 rV
 Db
 iT
-sW
+Kw
 vY
 ZF
 KR
@@ -14218,7 +14500,7 @@ vY
 vY
 tB
 FI
-na
+wF
 vY
 bs
 yN
@@ -14332,7 +14614,7 @@ Cu
 pJ
 TE
 vY
-gD
+If
 Uv
 vY
 qC
@@ -15438,8 +15720,8 @@ KR
 vY
 vY
 vY
-Nl
-Aa
+Ik
+ZY
 vY
 GE
 aD
